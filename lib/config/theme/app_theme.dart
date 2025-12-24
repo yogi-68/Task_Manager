@@ -1,0 +1,71 @@
+import 'package:flex_color_scheme/flex_color_scheme.dart';
+import 'package:flutter/material.dart';
+
+@immutable
+class AppTheme {
+  const AppTheme._();
+
+  static final light = FlexThemeData.light(
+    scheme: FlexScheme.indigo,
+    surfaceMode: FlexSurfaceMode.highScaffoldLowSurfacesVariantDialog,
+    blendLevel: 40,
+    appBarStyle: FlexAppBarStyle.primary,
+    appBarOpacity: 0.95,
+    appBarElevation: 0,
+    transparentStatusBar: true,
+    tabBarStyle: FlexTabBarStyle.forBackground,
+    tooltipsMatchBackground: true,
+    swapColors: true,
+    lightIsWhite: true,
+    visualDensity: FlexColorScheme.comfortablePlatformDensity,
+    fontFamily: 'Times New Roman',
+    textTheme: const TextTheme(
+      displayLarge: TextStyle(fontFamily: 'Times New Roman'),
+      displayMedium: TextStyle(fontFamily: 'Times New Roman'),
+      displaySmall: TextStyle(fontFamily: 'Times New Roman'),
+      headlineLarge: TextStyle(fontFamily: 'Times New Roman'),
+      headlineMedium: TextStyle(fontFamily: 'Times New Roman'),
+      headlineSmall: TextStyle(fontFamily: 'Times New Roman'),
+      titleLarge: TextStyle(fontFamily: 'Times New Roman'),
+      titleMedium: TextStyle(fontFamily: 'Times New Roman'),
+      titleSmall: TextStyle(fontFamily: 'Times New Roman'),
+      bodyLarge: TextStyle(fontFamily: 'Times New Roman'),
+      bodyMedium: TextStyle(fontFamily: 'Times New Roman'),
+      bodySmall: TextStyle(fontFamily: 'Times New Roman'),
+      labelLarge: TextStyle(fontFamily: 'Times New Roman'),
+      labelMedium: TextStyle(fontFamily: 'Times New Roman'),
+      labelSmall: TextStyle(fontFamily: 'Times New Roman'),
+    ),
+    primaryTextTheme: const TextTheme(
+      displayLarge: TextStyle(fontFamily: 'Times New Roman'),
+      displayMedium: TextStyle(fontFamily: 'Times New Roman'),
+      displaySmall: TextStyle(fontFamily: 'Times New Roman'),
+      headlineLarge: TextStyle(fontFamily: 'Times New Roman'),
+      headlineMedium: TextStyle(fontFamily: 'Times New Roman'),
+      headlineSmall: TextStyle(fontFamily: 'Times New Roman'),
+      titleLarge: TextStyle(fontFamily: 'Times New Roman'),
+      titleMedium: TextStyle(fontFamily: 'Times New Roman'),
+      titleSmall: TextStyle(fontFamily: 'Times New Roman'),
+      bodyLarge: TextStyle(fontFamily: 'Times New Roman'),
+      bodyMedium: TextStyle(fontFamily: 'Times New Roman'),
+      bodySmall: TextStyle(fontFamily: 'Times New Roman'),
+      labelLarge: TextStyle(fontFamily: 'Times New Roman'),
+      labelMedium: TextStyle(fontFamily: 'Times New Roman'),
+      labelSmall: TextStyle(fontFamily: 'Times New Roman'),
+    ),
+    subThemesData: const FlexSubThemesData(
+      useMaterial3Typography: true,
+      fabUseShape: true,
+      interactionEffects: true,
+      bottomNavigationBarElevation: 0,
+      bottomNavigationBarOpacity: 1,
+      navigationBarOpacity: 1,
+      navigationBarMutedUnselectedIcon: true,
+      inputDecoratorIsFilled: true,
+      inputDecoratorBorderType: FlexInputBorderType.outline,
+      inputDecoratorUnfocusedHasBorder: true,
+      blendOnColors: true,
+      popupMenuOpacity: 0.95,
+    ),
+  );
+}
